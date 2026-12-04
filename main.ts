@@ -1623,13 +1623,13 @@ sprites.onOverlap(SpriteKind.Projectile, SpriteKind.Enemy, function (sprite, oth
     sprites.destroy(sprite)
     if ((sprite.y - otherSprite.y) ** 2 < (sprite.x - otherSprite.x) ** 2) {
         if (sprite.x > otherSprite.x) {
-            otherSprite.x += -24
+            otherSprite.x -= 24
         } else {
             otherSprite.x += 24
         }
     } else {
         if (Rico.y > otherSprite.y) {
-            otherSprite.y += -24
+            otherSprite.y -= 24
         } else {
             otherSprite.y += 24
         }
@@ -1645,13 +1645,13 @@ sprites.onOverlap(SpriteKind.Player, SpriteKind.Enemy, function (sprite, otherSp
         statusbars.getStatusBarAttachedTo(StatusBarKind.Health, otherSprite).value += -1
         if ((sprite.y - otherSprite.y) ** 2 < (sprite.x - otherSprite.x) ** 2) {
             if (sprite.x > otherSprite.x) {
-                otherSprite.x += -64
+                otherSprite.x -= 64
             } else {
                 otherSprite.x += 64
             }
         } else {
             if (Rico.y > otherSprite.y) {
-                otherSprite.y += -64
+                otherSprite.y -= 64
             } else {
                 otherSprite.y += 64
             }
